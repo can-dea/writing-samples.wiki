@@ -107,7 +107,7 @@ In this section, you will create a new object and then add components to turn it
     1. In the **Mesh** field, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Selection-Button.png) to open the **Select Mesh** window.
     1. Select **Sphere**. 
     1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the Select Mesh window.
-> A mesh filter adds a shape but no visual. After the next step, the sphere will be visible.
+    > A mesh filter adds a shape but no visual. After the next step, the sphere will be visible.
 
 1. <a name="MeshRenderer">Add the mesh renderer component so that you can see the object’s shape and set its material.</a>
     1. In the **Inspector** panel, select **Add Component**. 
@@ -157,8 +157,7 @@ To create a basic custom material:
 1. Select a colour: 
     1. On the right of the **Albedo** label, select the white rectangle to open the **Color** window. 
     1. Select a colour. 
-    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the **Color** window.
-> The white rectangle in step 4.a. changes to match the colour you selected.
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the **Color** window. 
 1. Give the new material a unique name:
     1. In the **Project** panel, locate the material file, right-click it, and then select **Rename**. 
     1. Press **Enter** to save your changes.
