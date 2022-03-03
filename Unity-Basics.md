@@ -1,3 +1,7 @@
+***
+### About this sample
+I wrote this sample in 2022 while learning about game development software by Unity. This sample is written in markdown.
+***
 Learn the basics of Unity, including editor features, scenes, objects, components, materials, and physics.
 > This document is based on [Code Monkey's Unity tutorial](https://www.youtube.com/watch?v=E6A4WvsDeLE&list=PLzDRvYVwl53vxdAPq8OznBAdjf0eeiipT&index=2) on YouTube.
 
